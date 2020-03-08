@@ -9,7 +9,7 @@ xpm install --global @xpack-dev-tools/arm-none-eabi-gcc@latest
 
 
 
-`**SPI driver**`
+**SPI driver**
 
 https://github.com/Rallare/fw-nrfconnect-nrf/tree/nrf9160_samples/samples/nrf9160/spi
 
